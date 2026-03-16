@@ -64,3 +64,9 @@ for linha in tabela.index:
 
     if not pd.isna(obs):
         pyautogui.write(str(obs))
+    
+    pyautogui.press("tab")
+
+    pyautogui.press("enter")
+
+    pyautogui.scroll(5000)
