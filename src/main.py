@@ -1,5 +1,6 @@
 import pyautogui
 import time
+import pandas as pd
 
 pyautogui.PAUSE = 0.7
 
@@ -24,3 +25,7 @@ pyautogui.write("sua senha") #your password
 pyautogui.click(x=971, y=529)
 
 time.sleep(3)
+
+tabela = pd.read_csv("data/produtos.csv")
+
+print(tabela)
