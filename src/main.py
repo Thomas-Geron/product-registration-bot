@@ -57,3 +57,10 @@ for linha in tabela.index:
     pyautogui.press("tab")
 
     pyautogui.write(str(tabela.loc[linha, "custo"]))
+    
+    pyautogui.press("tab")
+
+    obs = tabela.loc[linha, "obs"]
+
+    if not pd.isna(obs):
+        pyautogui.write(str(obs))
