@@ -12,3 +12,15 @@ pyautogui.write("https://exemplo.com/") #website link
 pyautogui.press("enter")
 
 time.sleep(3)
+
+pyautogui.click(x=753, y=363)
+
+pyautogui.write("freeman8250@uorak.com") #your email
+
+pyautogui.press("tab")
+
+pyautogui.write("sua senha") #your password
+
+pyautogui.click(x=971, y=529)
+
+time.sleep(3)
