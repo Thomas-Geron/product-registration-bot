@@ -29,3 +29,11 @@ time.sleep(3)
 tabela = pd.read_csv("data/produtos.csv")
 
 print(tabela)
+
+for linha in tabela.index:
+
+    pyautogui.click(x=779, y=252)
+
+    codigo = tabela.loc[linha, "codigo"]
+
+    pyautogui.write(str(codigo))
